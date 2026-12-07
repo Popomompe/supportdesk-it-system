@@ -1,38 +1,39 @@
-# SupportDesk SA
+# 🛠️ SupportDesk SA — IT Helpdesk & Asset Register
 
-A simple IT Helpdesk and Asset Register for a small South African business.
-It uses only Python 3 (no pip, no Node.js). Data is saved in a SQLite file.
+I built **SupportDesk SA** to solve a common problem in small South African offices: tracking IT support requests and company hardware without messy spreadsheets or expensive software.
 
-## What you can do
-- **Dashboard:** open tickets, high priority tickets, resolved tickets, total assets, assets in use, assets in repair.
-- **Tickets:** add, edit, delete, change status (Open, In Progress, Resolved), search, filter by status or priority.
-- **Assets:** add, edit, delete, search, filter, change who has the device and its condition.
-- **Export CSV:** buttons on the Tickets and Assets pages. Open the file in Excel.
-- **Dark / light theme:** click "Theme" at the top. It also works on a phone.
+It runs locally using **Python 3 and SQLite** (no external packages needed) and comes with sample South African office tickets and equipment so you can test everything right away.
 
-## How to run (Windows)
-1. Install Python 3 from python.org. Tick "Add Python to PATH" (the `py` command comes with it).
-2. Open the folder in VS Code (File > Open Folder).
-3. Open the terminal (Ctrl + `) and type: `py app.py`
-4. Your browser opens at http://localhost:8000. If not, open that address yourself.
-5. To stop, click the terminal and press Ctrl + C.
+---
 
-You can also double-click `run.bat`.
+## ✨ What It Does
+- 📊 **Live Overview Dashboard:** Shows open tickets, high-priority issues, resolved tickets, and how many devices are in use or need repair.
+- 🎫 **IT Support Tickets:** Log new requests (Password Reset, Network, Hardware, Software), update statuses (`Open` → `In Progress` → `Resolved`), search, and filter by priority.
+- 💻 **IT Asset Register:** Track laptops, monitors, routers, UPS units, serial numbers, who has each device, and device condition.
+- 📥 **Excel-Ready CSV Exports:** Download filtered ticket and asset reports in one click (with formula-injection protection built in).
+- 🌓 **Dark & Light Mode:** Works cleanly on both desktop and mobile screens.
 
-## How to run the tests
-`py -m unittest discover tests`
+---
 
-The tests use a temporary database, so your real data is safe.
+## 📸 Screenshots
+<img width="1919" height="909" alt="Screenshot 2026-12-07 182715" src="https://github.com/user-attachments/assets/b2a4afa5-0ca5-424a-b819-a54ea6045b4c" />
+<img width="1919" height="916" alt="Screenshot 2026-12-07 182745" src="https://github.com/user-attachments/assets/45865aa4-c880-4c31-a0c3-81ee24e95fa0" />
+<img width="1919" height="918" alt="Screenshot 2026-12-07 182805" src="https://github.com/user-attachments/assets/78c7a844-8334-48f8-8dae-18f89524863e" />
 
-## Notes
-- The first run creates `supportdesk.db` and adds sample tickets and equipment.
-- To start fresh, stop the app and delete `supportdesk.db`. It is rebuilt on the next run.
-- "Open tickets" means tickets that are not Resolved. "Assets in use" means assigned and not Retired.
-- The server only listens on your own computer (127.0.0.1). Do not put it on the internet as it has no login.
-- If port 8000 is busy, change `PORT` near the top of `app.py`.
+---
 
-## Files
-- `app.py` - server, database and API
-- `run.bat` - double-click start
-- `static/` - web page (`index.html`, `style.css`, `app.js`)
-- `tests/test_app.py` - unit tests
+## 🧰 Tech Stack
+- **Backend & Database:** Python 3 (`http.server`, `sqlite3`, `csv`)
+- **Frontend:** HTML5, CSS3, Vanilla JavaScript
+- **Testing:** Python `unittest` (data validation, CRUD, CSV export, and HTTP API tests)
+
+---
+
+## 🚀 How to Run Locally
+1. Make sure **Python 3** is installed.
+2. Open the folder in VS Code and open the terminal (`Ctrl + \``).
+3. Run the app:
+   `py app.py`
+4. Open **`http://localhost:8000`** in your browser (or double-click `run.bat`).
+5. Run the unit tests anytime with:
+   `py -m unittest discover tests`
