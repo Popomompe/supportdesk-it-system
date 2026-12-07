@@ -5,6 +5,9 @@ I built **SupportDesk SA** to solve a common problem in small South African offi
 It runs locally using **Python 3 and SQLite** (no external packages needed) and comes with sample South African office tickets and equipment so you can test everything right away.
 
 ---
+🔗 **Live Interactive Demo:** [https://popomompe.github.io/supportdesk-it-system/](https://popomompe.github.io/supportdesk-it-system/) *(browser preview; full Python + SQLite backend runs locally with `py app.py`)*
+
+---
 
 ## ✨ What It Does
 - 📊 **Live Overview Dashboard:** Shows open tickets, high-priority issues, resolved tickets, and how many devices are in use or need repair.
